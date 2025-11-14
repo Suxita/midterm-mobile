@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">ECommerceApp</string>
+
+    <string name="cart_title">Cart</string>
+    <string name="empty_cart_message">Discusses the factors that make a logo successful by analyzing the research, brainstorming, sketching, and stylistic experiments that led to its development</string>
+    <string name="start_shopping">Start Shopping</string>
+
+    <string name="product_title">Product</string>
+    <string name="product_name">Oil</string>
+    <string name="product_description">Discusses the factors that make a logo successful by analyzing the research, brainstorming, sketching, and stylistic experiments that led to its development</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="delivery_options">offers</string>
+    <string name="meeting_point">various installment options</string>
+    <string name="meeting_investment">monthly installment</string>
+    <string name="arrive_birthday">jumia birthday</string>
+
+    <string name="my_cart_title">My Cart</string>
+    <string name="on_screen">On-screen:</string>
+    <string name="voucher_promo">Voucher Promo:</string>
+    <string name="total">Total</string>
+    <string name="place_order">Place Order</string>
+
+    <string name="payment_successful">Payment Successful!</string>
+    <string name="done">Done</string>
+    <string name="plus">+</string>
+    <string name="minus">-</string>
+    <string name="hear">♡</string>
+    <string name="trash">🗑</string>
+    <string name="back"><![CDATA[<]]></string>
+    <string name="o">o</string>
+    <string name="stsr">⭐⭐⭐⭐⭐</string>
+    <string name="rate">(4.5)</string>
+    <string name="discover_this_basic_item">Discover this basic item</string>
+    <string name="oil">Oil</string>
+    <string name="_2">2</string>
+</resources>
